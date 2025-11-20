@@ -1,5 +1,5 @@
 Welcome to the truekki-1 wiki!
-1. Convenciones de Commit (Ejemplo de Commit Correcto)
+1. Convenciones de Commit
 
 FIX(JIRA-789): Corrección del bug que impedía subir imágenes en Truekki
 Se corrigió la validación del archivo en el backend y se reemplazó la dependencia obsoleta del servicio de almacenamiento, que generaba errores de firma y permisos. Se actualizó también la configuración de CORS para permitir el flujo correcto entre frontend–API–S3.
